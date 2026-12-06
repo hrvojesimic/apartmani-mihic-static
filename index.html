@@ -1,844 +1,847 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Apartmani Mihić</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <link href="css/bootstrap.min.css" rel="stylesheet"/>
-    <link href="css/agency.css" rel="stylesheet"/>
-    <link rel="stylesheet" href="lightbox2/css/lightbox.css" type="text/css" media="screen"/>
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css"/>
-    <link href="https://fonts.googleapis.com/css?family=Kaushan+Script" rel="stylesheet" type="text/css"/>
-    <link href="https://fonts.googleapis.com/css?family=Droid+Serif:400,700,400italic,700italic" rel="stylesheet"
-          type="text/css"/>
-    <link href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,100,300,700" rel="stylesheet" type="text/css"/>
-    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-    <!--[if lt IE 9]>
-    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
-    <script type="text/javascript">
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-163412-1']);
-  _gaq.push(['_trackPageview']);
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="pageTitle">Apartmani Mihić · Family apartments in Srima, Croatia</title>
+<meta name="description" data-i18n-content="pageDescription" content="Explore three family apartments with a shared olive garden near the beach in Srima, Croatia. Contact the Mihić family about your stay.">
+<link rel="canonical" href="https://apartmani-mihic.hr/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://apartmani-mihic.hr/">
+<meta property="og:title" data-i18n-content="pageTitle" content="Apartmani Mihić · Family apartments in Srima, Croatia">
+<meta property="og:description" data-i18n-content="pageDescription" content="Explore three family apartments with a shared olive garden near the beach in Srima, Croatia. Contact the Mihić family about your stay.">
+<meta property="og:image" content="https://apartmani-mihic.hr/assets/site/garden.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8f6ef"><link rel="icon" href="assets/site/favicon.png">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #faf8f2;
+  --ink: #263b32;
+  --muted: #536258;
+  --line: #c9c9b9;
+  --rust: #90482e;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans); }
+a { color: inherit; }
+button, select, input, textarea { font: inherit; }
+button, select, a { touch-action: manipulation; }
+:focus-visible { outline: 3px solid #096fb2; outline-offset: 4px; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3, .brand { font-family: var(--serif); font-weight: 400; }
+h2 { font-size: clamp(2.5rem,5vw,4.35rem); line-height: 1.06; letter-spacing: -.055em; }
+.wrap, .inquiry-inner { width: min(1192px, calc(100% - clamp(2.4rem,9vw,9rem))); margin-inline: auto; }
+.block { padding-block: clamp(3.75rem,6.8vw,7.3rem); }
+.skip { position: absolute; z-index: 4; left: 1rem; top: .5rem; transform: translateY(-180%); background: white; padding: 1rem; }
+.skip:focus { transform: none; }
+header { background: var(--paper); }
+.header-inner, header nav, .header-actions, .language-picker, .brand, .nav-cta { display: flex; align-items: center; }
+.header-inner { min-height: 76px; gap: clamp(1.3rem,4vw,4rem); justify-content: space-between; }
+.brand { gap: .55rem; text-decoration: none; white-space: nowrap; font-size: clamp(1.25rem,2.1vw,1.8rem); letter-spacing: -.055em; }
+.sun { font: 2.45rem/1 Georgia,serif; color: var(--rust); }
+header nav { gap: clamp(1.2rem,2.5vw,2.3rem); }
+header nav a, .nav-cta { text-decoration: none; font-size: .87rem; font-weight: 600; }
+header nav a:hover { color: var(--rust); text-decoration: underline; text-underline-offset: .35em; }
+.header-actions { gap: 1.5rem; }
+.language-picker { gap: .2rem; }
+.language-picker span { font-size: 1.25rem; }
+.language-picker select { background: transparent; color: var(--ink); border: 0; font-size: .84rem; padding: .6rem 0; cursor: pointer; }
+.nav-cta, .button-primary { background: var(--ink); color: #fff; border: 1px solid var(--ink); }
+.nav-cta { padding: .48rem 1rem; gap: .9rem; border-radius: 2px; }
+.hero { position: relative; isolation: isolate; overflow: hidden; color: white; background: #394334; display: grid; align-items: end; min-height: clamp(450px,36vw,570px); }
+.hero>img, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero>img { z-index: -2; object-fit: cover; object-position: center 54%; }
+.hero::after { content: ""; z-index: -1; background: linear-gradient(90deg,rgba(17,30,22,.86) 0%,rgba(17,27,19,.65) 36%,rgba(17,27,19,.13) 76%),linear-gradient(0deg,#17211766,transparent 58%); }
+.hero-content { padding-block: clamp(2.8rem,4.3vw,4.8rem); }
+.place { font-size: .71rem; font-weight: 650; letter-spacing: .16em; text-transform: uppercase; display: flex; align-items: center; gap: .65rem; }
+.place>span:first-child { font-size: 1.2rem; color: #e6c493; }
+h1 { margin-block: .9rem 1.1rem; font-size: clamp(3.45rem,6.8vw,6.6rem); letter-spacing: -.063em; line-height: .96; }
+h1 em { display: block; color: #f0dfb8; font-weight: 400; }
+.hero-intro { max-width: 29rem; font-size: clamp(1rem,1.35vw,1.13rem); line-height: 1.53; color: #fff; }
+.hero-button, .button { display: inline-flex; gap: 1.1rem; justify-content: center; align-items: center; cursor: pointer; text-decoration: none; font-size: .9rem; font-weight: 650; padding: .78rem 1.15rem; border-radius: 2px; }
+.hero-button { background: var(--paper); color: var(--ink); margin-top: 1.5rem; }
+.hero-button:hover { background: #eee2c9; }
+.facts { border-bottom: 1px solid var(--line); background: #eeeee3; }
+.fact-inner { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; min-height: 55px; gap: .55rem 1.2rem; padding-block: .65rem; }
+.fact-inner>span { display: inline-flex; align-items: center; gap: .7rem; font-size: .85rem; font-weight: 550; }
+.fact-inner>span::before { content: ""; width: .38rem; height: .38rem; border: 1px solid #856f48; transform: rotate(45deg); }
+.section-head { margin-bottom: 2.15rem; }
+.section-head p, .feature-copy p, .contact p, .inquiry-intro p { margin-top: .9rem; color: var(--muted); }
+.heading-rule { width: 2.55rem; height: 2px; background: var(--rust); margin-bottom: .95rem; }
+.card-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(1rem,2.7vw,2.5rem); }
+.photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); grid-template-rows: auto auto; gap: 4px; }
+.photos a { overflow: hidden; }
+.photos a:first-child { grid-column: span 2; }
+.photos img { width: 100%; aspect-ratio: 3 / 1; height: auto; object-fit: cover; transition: transform .24s; }
+.photos a:first-child img { aspect-ratio: 1.56; }
+.photos a:hover img { transform: scale(1.035); }
+.card-copy { padding: 1.1rem 0 0; }
+.card-copy small { font-size: .7rem; text-transform: uppercase; letter-spacing: .11em; color: var(--rust); font-weight: 700; }
+h3 { font-size: clamp(2.1rem,3.8vw,3rem); letter-spacing: -.06em; line-height: 1.13; margin: .2rem 0 .45rem; }
+.card-copy p { font-size: .95rem; color: var(--muted); }
+.card-copy p:first-of-type { color: var(--ink); font-weight: 600; margin-bottom: .35rem; }
+.text-link { display: inline-flex; gap: .75rem; align-items: baseline; font-weight: 650; margin-top: 1rem; text-decoration-thickness: 1px; text-underline-offset: .35em; text-decoration-color: #839080; }
+.text-link:hover { color: var(--rust); }
+.shared { border-top: 1px solid var(--line); padding-top: 1rem; margin-top: 2rem; color: var(--muted); font-size: .91rem; }
+.garden-section { background: #e8ebdf; padding-block: clamp(3.5rem,5.8vw,6rem); }
+.feature, .contact, .inquiry-inner { display: grid; grid-template-columns: 1.12fr .88fr; gap: clamp(1.8rem,6vw,6.5rem); align-items: center; }
+.feature-copy p { max-width: 34rem; }
+.feature-photo img { width: 100%; aspect-ratio: 1.65; height: auto; object-fit: cover; }
+.garden-thumb { display: inline-flex; align-items: center; gap: .75rem; margin-top: 1.3rem; text-decoration: none; font-size: .88rem; font-weight: 600; }
+.garden-thumb img { width: 68px; height: 49px; object-fit: cover; }
+.location { grid-template-columns: .88fr 1.12fr; }
+.inquiry-section { background: #e9e9dc; padding-block: clamp(3.5rem,6vw,6rem); }
+.inquiry-inner { grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); align-items: start; }
+.inquiry-intro p { max-width: 32rem; }
+.form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .85rem 1rem; }
+.field { display: flex; flex-direction: column; min-width: 0; }
+.field-wide { grid-column: 1/-1; }
+.field label { font-size: .9rem; font-weight: 650; margin-bottom: .23rem; }
+.inquiry-form :is(input,textarea,select) { width: 100%; min-width: 0; padding: .62rem .72rem; color: var(--ink); border: 1px solid #888e7e; border-radius: 2px; background: #fffef9; }
+.inquiry-form textarea { resize: vertical; }
+.inquiry-form > p:not(:empty) { margin-top: .9rem; }
+.inquiry-form [aria-invalid=true] { border-color: #a2351d; }
+.field-error { color: #8c241a; font-size: .84rem; }
+.form-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: 1rem .5rem; }
+.button-secondary { border: 1px solid #526456; color: var(--ink); background: transparent; }
+dialog.gallery-dialog { max-width: min(94vw,1100px); max-height: 94vh; padding: 1rem; border: 0; background: var(--paper); color: var(--ink); }
+dialog::backdrop { background: #17231de0; }
+.gallery-dialog img { max-width: 100%; width: auto; height: auto; max-height: 70vh; margin: 0 auto; object-fit: contain; }
+.gallery-dialog figure { margin: 0; }
+.gallery-dialog figcaption { margin-top: .5rem; }
+.gallery-close { cursor: pointer; padding: .45rem .8rem; color: var(--ink); background: var(--paper); border: 1px solid var(--line); margin-bottom: .5rem; }
+.contact address { display: grid; font-style: normal; gap: .25rem; }
+.contact a { width: fit-content; text-underline-offset: .2em; }
+footer { background: var(--ink); color: var(--paper); padding-block: 1.6rem; }
+footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+footer .sun { color: #e5c597; }
+footer small { font-size: .8rem; }
+@media(max-width: 800px) {
+  .header-inner { gap: .5rem 1rem; flex-wrap: wrap; padding-block: .6rem; }
+  header nav { order: 3; width: 100%; justify-content: space-between; gap: .5rem; border-top: 1px solid var(--line); padding-top: .43rem; }
+  .header-actions { gap: .75rem; }
+  .card-grid { gap: 1rem; }
+  .inquiry-inner { grid-template-columns: 1fr; }
+}
+@media(max-width: 650px) {
+  .header-inner { min-height: 0; }
+  .hero { min-height: 425px; }
+  .hero::after { background: linear-gradient(90deg,#17241bd4,#17241b70),linear-gradient(0deg,#17211770,transparent); }
+  .hero-content { padding-block: 2.6rem; }
+  .fact-inner { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .fact-inner>span { font-size: .78rem; gap: .45rem; }
+  .card-grid, .feature, .contact { grid-template-columns: minmax(0,1fr); }
+  .card-grid { gap: 2.5rem; }
+  .photos { grid-template-columns: 3fr 1fr; grid-template-rows: 1fr 1fr; aspect-ratio: 1.95; }
+  .photos a:first-child { grid-column: 1; grid-row: span 2; }
+  .photos a img, .photos a:first-child img { width: 100%; height: 100%; aspect-ratio: auto; }
+  .garden-section .feature-copy { order: -1; }
+  footer .wrap { flex-wrap: wrap; }
+}
+@media(max-width: 390px) {
+  .header-actions { gap: .35rem; }
+  .language-picker span { display: none; }
+  .nav-cta { padding: .4rem .5rem; gap: .35rem; font-size: .8rem; }
+  .brand { font-size: 1.14rem; gap: .25rem; }
+  .sun { font-size: 1.8rem; }
+  .form-grid { grid-template-columns: 1fr; }
+}
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none!important; animation: none!important; } }
 
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-    </script>
+.room-details { margin: 0 0 1rem; border-top: 1px solid #dcd7cb; padding-top: .75rem; }
+.room-details h4 { margin: 0 0 .45rem; font-size: 1rem; }
+.room-details ul { padding-inline-start: 1.15rem; }
+.room-details li + li { margin-top: .45rem; }
+.extra-photos { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .4rem; margin-block: .8rem; }
+.extra-photos img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .2rem; }
+.extra-photos a[href*="tlocrt"] img { object-fit: contain; background: #fff; }
+
+#gallery-dialog { width: min(940px, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 1px solid #546158; border-radius: 1.1rem; background: #192620; color: #fbf8ee; }
+#gallery-dialog::backdrop { background: rgb(10 17 13 / 88%); }
+#gallery-dialog .gallery-close { position: static; }
+.gallery-header, .gallery-controls { display: flex; align-items: center; gap: .75rem; }
+#gallery-count { margin-inline-start: auto; font-variant-numeric: tabular-nums; color: #d3ddce; }
+#gallery-dialog figure { margin: .75rem 0; }
+#gallery-image { width: 100%; height: min(57dvh, 550px); object-fit: contain; background: #101914; border-radius: .55rem; }
+#gallery-dialog figcaption { padding: .8rem 0 .25rem; text-align: start; color: #fbf8ee; }
+#gallery-description { display: block; color: #d3ddce; margin-top: .25rem; }
+.gallery-controls[hidden] { display: none; }
+.gallery-controls { justify-content: space-between; }
+.gallery-controls button { border: 1px solid #778577; background: #2a3b31; color: #fbf8ee; border-radius: 100px; padding: .5rem .85rem; cursor: pointer; min-height: 44px; }
+.gallery-controls button:hover { background: #3a5042; }
+
+.host-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: 1.25rem 1rem; }
+.host { display: grid; justify-items: start; align-content: start; gap: .3rem; }
+.host img { width: 5rem; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.host a { white-space: nowrap; font-size: .9rem; }
+.host-contacts > a { margin-top: .5rem; }
+</style><noscript><style>.inquiry-form,.language-picker{display:none!important}</style></noscript>
 </head>
-
-<body id="page-top" class="index">
-
-<nav class="navbar navbar-default navbar-fixed-top">
-    <div class="container">
-        <div class="navbar-header page-scroll">
-            <button type="button" class="navbar-toggle" data-toggle="collapse"
-                    data-target="#bs-example-navbar-collapse-1">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-            </button>
-            <a class="navbar-brand page-scroll" href="#page-top">Apartmani Mihić</a>
-        </div>
-        <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-            <ul class="nav navbar-nav navbar-right">
-                <li class="hidden">
-                    <a href="#page-top"></a>
-                </li>
-                <li>
-                    <a class="page-scroll" href="#offer">Offer</a>
-                </li>
-                <li>
-                    <a class="page-scroll" href="#tijat">Tijat</a>
-                </li>
-                <li>
-                    <a class="page-scroll" href="#prvic">Prvić</a>
-                </li>
-                <li>
-                    <a class="page-scroll" href="#zlarin">Zlarin</a>
-                </li>
-                <li>
-                    <a class="page-scroll" href="#house">House</a>
-                </li>
-                <li>
-                    <a class="page-scroll" href="#contact">Reservation</a>
-                </li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<header>
-    <div class="container">
-        <div class="intro-text">
-            <div class="intro-lead-in">Welcome to</div>
-            <div class="intro-heading">Apartments Mihic</div>
-            <a href="#offer" class="page-scroll btn btn-xl">Please come in</a>
-            <div class="intro-langs">|
-                <a href="index.html">► English</a><span> | </span>
-                <a href="index.hr.html">► Hrvatski</a><span> | </span>
-                <a href="index.de.html">► Deutsch</a><span> | </span>
-                <a href="index.sl.html">► Slovenščina</a><span> | </span>
-            </div>
-        </div>
-    </div>
-</header>
-
-
-<section id="offer" class="bg-light-gray">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12 text-center">
-                <h2 class="section-heading">Our offer</h2>
-                <h3 class="section-subheading text-muted">Welcome to the house of the family Mihic, placed in the shades of old oaks in Srima, the suburbia of Vodice. We invite you to stay in our three modern and comfortable apartments:</h3>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-4 col-sm-6 col-xs-12 portfolio-item">
-    <a href="#tijat">
-        <img src="srima/tijat/_front.jpg" class="img-responsive"
-             title="Apartment Tijat"/>
-    </a>
-    <div class="portfolio-caption">
-        <h4>Apartment Tijat</h4>
-        <p class="text-muted">one-bedroom apartment with 38 m<sup>2</sup> of inside area</p>
-    </div>
+<body id="top">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header><div class="header-inner wrap"><a class="brand" href="#top"><span class="sun" aria-hidden="true">☼</span> Apartmani Mihić</a>
+<nav data-i18n-aria-label="navLabel" aria-label="Main navigation"><a href="#apartments" data-i18n="navApartments">Apartments</a><a href="#garden" data-i18n="navGarden">Garden</a><a href="#location" data-i18n="navLocation">Location</a><a href="#contact" data-i18n="navContact">Contact</a></nav>
+<div class="header-actions"><label class="language-picker"><span aria-hidden="true">◎</span><select id="language" aria-label="Language" data-i18n-aria-label="language"><option value="en" lang="en">EN</option><option value="hr" lang="hr">HR</option><option value="de" lang="de">DE</option><option value="sl" lang="sl">SL</option></select></label><a class="nav-cta" href="#inquiry"><span data-i18n="navInquiry">Enquire</span> <span aria-hidden="true">↗</span></a></div></div></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title"><img src="assets/site/garden.jpg" srcset="assets/site/garden-mobile.jpg 900w, assets/site/garden.jpg 1445w" sizes="100vw" width="1445" height="599" alt="Olive trees and deckchairs outside the family apartments" data-i18n-alt="alt-garden" fetchpriority="high">
+<div class="hero-content wrap"><p class="place"><span aria-hidden="true">✷</span> <span data-i18n="heroPlace">Srima · Dalmatia, Croatia</span></p>
+<h1 id="hero-title"><span data-i18n="heroLead">By the sea,</span> <em data-i18n="heroAccent">under the olives.</em></h1>
+<p class="hero-intro" data-i18n="heroIntro">Three family apartments, a shady garden and the Adriatic just a short walk away.</p>
+<a class="hero-button" href="#apartments"><span data-i18n="choose">Explore apartments</span> <span aria-hidden="true">↓</span></a></div></section>
+<div class="facts"><div class="wrap fact-inner"><span><span data-i18n="beachFact">Beach · 200 m</span></span><span><span data-i18n="gardenFact">Shared olive garden</span></span><span><span data-i18n="parkingFact">Courtyard parking</span></span><span><span data-i18n="wifiFact">Wi-Fi included</span></span></div></div>
+<section id="apartments" class="wrap block"><div class="section-head"><div class="heading-rule"></div><h2 data-i18n="apartmentsTitle">Our apartments</h2><p data-i18n="apartmentsIntro">Choose a balcony, a spacious terrace or a studio beside the garden.</p></div><div class="card-grid">
+<article id="tijat" class="apartment">
+<div class="photos"><a data-gallery href="assets/site/tijat-balcony.jpg"><img src="assets/site/tijat-balcony.jpg" width="900" height="675" alt="Table on the Tijat balcony overlooking the rooftops" data-i18n-alt="alt-tijat-balcony" loading="lazy" decoding="async"></a>
+<a data-gallery href="assets/site/tijat-room.jpg"><img src="assets/site/tijat-room.jpg" width="900" height="506" alt="Double bed in Tijat" data-i18n-alt="alt-tijat-room" loading="lazy" decoding="async"></a>
+<a data-gallery href="assets/site/tijat-kitchen.jpg"><img src="assets/site/tijat-kitchen.jpg" width="900" height="506" alt="Tijat kitchen with dining table" data-i18n-alt="alt-tijat-kitchen" loading="lazy" decoding="async"></a></div>
+<div class="card-copy"><small data-i18n="tijatType">One-bedroom apartment</small><h3>Tijat</h3><p data-i18n="tijatMeta">38 m² of indoor space + 8 m² balcony</p><div class="room-details">
+<h4 data-i18n="roomDetails">Amenities and photos</h4>
+<ul><li data-i18n="bedroom">Separate bedroom with a double bed</li><li data-i18n="sofaTwo">Living room with a three-seat sofa that converts to a bed for two</li><li data-i18n="bathTub">Bathroom with a bathtub</li><li data-i18n="tijatOutside">The balcony has a table and a view over the rooftops.</li><li data-i18n="kitchenApartment">Kitchen with hob, oven, microwave, kettle, toaster, fridge and freezer.</li><li data-i18n="apartmentComfort">Air conditioning, satellite TV with a digital receiver, and Wi-Fi included.</li></ul>
+<div class="extra-photos">
+  <a data-gallery href="assets/site/tijat-extra-blagovaonica.jpg"><img src="assets/site/tijat-extra-blagovaonica.jpg" alt="Dining area" data-i18n-alt="tijatPhoto0" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/tijat-extra-kauc.jpg"><img src="assets/site/tijat-extra-kauc.jpg" alt="Living room sofa" data-i18n-alt="tijatPhoto1" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/tijat-extra-kava.jpg"><img src="assets/site/tijat-extra-kava.jpg" alt="Coffee cups and kettle" data-i18n-alt="tijatPhoto2" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/tijat-extra-kupaonica.jpg"><img src="assets/site/tijat-extra-kupaonica.jpg" alt="Bathroom with bathtub" data-i18n-alt="tijatPhoto3" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/tijat-extra-stol.jpg"><img src="assets/site/tijat-extra-stol.jpg" alt="Dining table with yellow chairs" data-i18n-alt="tijatPhoto4" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/tijat-extra-tlocrt.jpg"><img src="assets/site/tijat-extra-tlocrt.jpg" alt="Floor plan" data-i18n-alt="tijatPhoto5" loading="lazy" decoding="async"></a>
 </div>
-            <div class="col-md-4 col-sm-6 col-xs-12 portfolio-item">
-    <a href="#prvic">
-        <img src="srima/prvic/_front.jpg" class="img-responsive"
-             title="Apartment Prvic"/>
-    </a>
-    <div class="portfolio-caption">
-        <h4>Apartment Prvic</h4>
-        <p class="text-muted">one-bedroom apartment with 37 m<sup>2</sup> of inside area</p>
-    </div>
 </div>
-            <div class="col-md-4 col-sm-6 col-xs-12 portfolio-item">
-    <a href="#zlarin">
-        <img src="srima/zlarin/_front.jpg" class="img-responsive"
-             title="Apartment Zlarin"/>
-    </a>
-    <div class="portfolio-caption">
-        <h4>Apartment Zlarin</h4>
-        <p class="text-muted">studio apartment with 20 m<sup>2</sup> of inside area</p>
-    </div>
+<a class="text-link" href="#inquiry" data-apartment="Tijat"><span data-i18n="tijatAsk">Ask about Tijat</span> <span aria-hidden="true">↗</span></a></div></article>
+<article id="prvic" class="apartment">
+<div class="photos"><a data-gallery href="assets/site/prvic-terrace.jpg"><img src="assets/site/prvic-terrace.jpg" width="900" height="675" alt="Table and chairs on the Prvić terrace" data-i18n-alt="alt-prvic-terrace" loading="lazy" decoding="async"></a>
+<a data-gallery href="assets/site/prvic-room.jpg"><img src="assets/site/prvic-room.jpg" width="900" height="600" alt="Double bed in Prvić" data-i18n-alt="alt-prvic-room" loading="lazy" decoding="async"></a>
+<a data-gallery href="assets/site/prvic-living.jpg"><img src="assets/site/prvic-living.jpg" width="900" height="675" alt="Dining table and sofa in Prvić" data-i18n-alt="alt-prvic-living" loading="lazy" decoding="async"></a></div>
+<div class="card-copy"><small data-i18n="prvicType">One-bedroom apartment</small><h3>Prvić</h3><p data-i18n="prvicMeta">37 m² of indoor space + 50 m² terrace</p><div class="room-details">
+<h4 data-i18n="roomDetails">Amenities and photos</h4>
+<ul><li data-i18n="bedroom">Separate bedroom with a double bed</li><li data-i18n="sofaTwo">Living room with a three-seat sofa that converts to a bed for two</li><li data-i18n="bathShower">Bathroom with a shower</li><li data-i18n="prvicOutside">The 50 m² terrace has a table for meals outdoors.</li><li data-i18n="kitchenApartment">Kitchen with hob, oven, microwave, kettle, toaster, fridge and freezer.</li><li data-i18n="apartmentComfort">Air conditioning, satellite TV with a digital receiver, and Wi-Fi included.</li></ul>
+<div class="extra-photos">
+  <a data-gallery href="assets/site/prvic-extra-dnevni.jpg"><img src="assets/site/prvic-extra-dnevni.jpg" alt="Living room" data-i18n-alt="prvicPhoto0" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/prvic-extra-krevet.jpg"><img src="assets/site/prvic-extra-krevet.jpg" alt="Bed" data-i18n-alt="prvicPhoto1" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/prvic-extra-prvic.tlocrt.jpg"><img src="assets/site/prvic-extra-prvic.tlocrt.jpg" alt="Floor plan" data-i18n-alt="prvicPhoto2" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/prvic-extra-stol2.jpg"><img src="assets/site/prvic-extra-stol2.jpg" alt="Table and seating" data-i18n-alt="prvicPhoto3" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/prvic-extra-tus.jpg"><img src="assets/site/prvic-extra-tus.jpg" alt="Shower" data-i18n-alt="prvicPhoto4" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/prvic-extra-tv.jpg"><img src="assets/site/prvic-extra-tv.jpg" alt="TV area" data-i18n-alt="prvicPhoto5" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/prvic-extra-wc2.jpg"><img src="assets/site/prvic-extra-wc2.jpg" alt="Bathroom" data-i18n-alt="prvicPhoto6" loading="lazy" decoding="async"></a>
 </div>
-        </div>
-        <div class="row">
-            <div class="pull-left">
-                <a href="srima/polozaj.jpg" class="fbox floorplan">
-                    <img src="srima/polozaj.jpg"/>
-                </a>
-            </div>
-            <div class="row">
-                <div class="col-sm-6">
-                    <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/market.gif"/></td>
-        <td>Distance to supermarket: 100 m</td>
-    </tr>
-    <tr>
-        <td><img src="icons/beach.gif"/></td>
-        <td>Distance to beach: 200 m</td>
-    </tr>
-    <tr>
-        <td><img src="icons/center.gif"/></td>
-        <td>Distance to center of Vodice: 2 km</td>
-    </tr>
-    <tr>
-        <td><img src="icons/parking.gif"/></td>
-        <td>Secured parking next to our house</td>
-    </tr>
-    <tr>
-        <td><img src="icons/grill.gif"/></td>
-        <td>Barbeque house in the garden at your desposal</td>
-    </tr>
-    <tr>
-        <td><img src="icons/internet.gif"/></td>
-        <td>Broadband Internet wireless access included in price</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
-
-                </div>
-            </div>
-        </div>
+</div>
+<a class="text-link" href="#inquiry" data-apartment="Prvić"><span data-i18n="prvicAsk">Ask about Prvić</span> <span aria-hidden="true">↗</span></a></div></article>
+<article id="zlarin" class="apartment">
+<div class="photos"><a data-gallery href="assets/site/zlarin-veranda.jpg"><img src="assets/site/zlarin-veranda.jpg" width="900" height="506" alt="Covered ground-floor terrace beside Zlarin" data-i18n-alt="alt-zlarin-veranda" loading="lazy" decoding="async"></a>
+<a data-gallery href="assets/site/zlarin-room.jpg"><img src="assets/site/zlarin-room.jpg" width="900" height="399" alt="Double bed in the Zlarin studio" data-i18n-alt="alt-zlarin-room" loading="lazy" decoding="async"></a>
+<a data-gallery href="assets/site/zlarin-kitchen.jpg"><img src="assets/site/zlarin-kitchen.jpg" width="900" height="675" alt="Kitchen in the Zlarin studio" data-i18n-alt="alt-zlarin-kitchen" loading="lazy" decoding="async"></a></div>
+<div class="card-copy"><small data-i18n="zlarinType">Garden studio</small><h3>Zlarin</h3><p data-i18n="zlarinMeta">20 m² of indoor space + 10 m² terrace</p><div class="room-details">
+<h4 data-i18n="roomDetails">Amenities and photos</h4>
+<ul><li data-i18n="studioBed">Double bed and a sofa bed for one in the studio</li><li data-i18n="bathShower">Bathroom with a shower</li><li data-i18n="zlarinOutside">The covered ground-floor terrace has a table beside the garden.</li><li data-i18n="kitchenStudio">Kitchen with hob, microwave, kettle, toaster, fridge and freezer.</li><li data-i18n="apartmentComfort">Air conditioning, satellite TV with a digital receiver, and Wi-Fi included.</li></ul>
+<div class="extra-photos">
+  <a data-gallery href="assets/site/zlarin-extra-jug.jpg"><img src="assets/site/zlarin-extra-jug.jpg" alt="Wide view of the studio" data-i18n-alt="zlarinPhoto0" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/zlarin-extra-sofa.jpg"><img src="assets/site/zlarin-extra-sofa.jpg" alt="Studio sofa" data-i18n-alt="zlarinPhoto1" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/zlarin-extra-veranda-stol.jpg"><img src="assets/site/zlarin-extra-veranda-stol.jpg" alt="Terrace table" data-i18n-alt="zlarinPhoto2" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/zlarin-extra-wc.jpg"><img src="assets/site/zlarin-extra-wc.jpg" alt="Bathroom with shower" data-i18n-alt="zlarinPhoto3" loading="lazy" decoding="async"></a>
+  <a data-gallery href="assets/site/zlarin-extra-zlarin.tlocrt.jpg"><img src="assets/site/zlarin-extra-zlarin.tlocrt.jpg" alt="Floor plan" data-i18n-alt="zlarinPhoto4" loading="lazy" decoding="async"></a>
+</div>
+</div>
+<a class="text-link" href="#inquiry" data-apartment="Zlarin"><span data-i18n="zlarinAsk">Ask about Zlarin</span> <span aria-hidden="true">↗</span></a></div></article>
+</div></section>
+<section class="garden-section" id="garden"><div class="wrap feature"><div class="feature-photo"><img src="assets/site/barbecue.jpg" width="720" height="360" alt="Garden barbecue and table in the shade of olive trees" data-i18n-alt="alt-barbecue" loading="lazy" decoding="async"></div><div class="feature-copy"><h2 data-i18n="gardenTitle">Life in the garden</h2><p data-i18n="gardenBody">Share a meal by the barbecue, settle into a deckchair under the olives or let the children explore the playhouse and slide.</p><a href="assets/site/play.jpg" data-gallery class="garden-thumb"><img src="assets/site/play.jpg" width="900" height="502" alt="Children’s playhouse and slide in the garden" data-i18n-alt="alt-play" loading="lazy" decoding="async"><span data-i18n="playLink">See the playground</span> <span aria-hidden="true">↗</span></a></div></div></section>
+<section id="location" class="wrap block feature location"><div class="feature-copy"><h2 data-i18n="locationTitle">Beside the Adriatic</h2><p data-i18n="locationBody">Find us in Srima, a coastal village beside Vodice. The beach is about 200 m away, the nearest shop 100 m and central Vodice 2 km.</p><a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Srima%2C+Croatia"><span data-i18n="mapLink">Find Srima on the map</span> <span aria-hidden="true">↗</span></a></div><div class="feature-photo"><img src="assets/site/beach.jpg" width="720" height="420" alt="Waterfront and parasols on the beach at Srima" data-i18n-alt="alt-beach" loading="lazy" decoding="async"></div></section>
+<section id="inquiry" class="inquiry-section" aria-labelledby="inquiry-title">
+  <div class="inquiry-inner">
+    <div class="inquiry-intro">
+      <h2 id="inquiry-title" data-i18n="inquiry.title">Ask about your stay</h2>
+      <p data-i18n="inquiry.intro">Tell us when you would like to visit. We’ll reply with the price and availability for your dates.</p>
+      <a id="inquiry-email" href="mailto:info@apartmani-mihic.hr">info@apartmani-mihic.hr</a>
     </div>
+    <form class="inquiry-form" id="inquiry-form" novalidate hidden>
+      <div class="form-grid">
+        <div class="field field-wide">
+          <label for="inq-apartment" data-i18n="inquiry.apartment">Apartment</label>
+          <select id="inq-apartment" required aria-describedby="err-apartment">
+            <option value="" data-i18n="inquiry.choose">Choose an apartment</option>
+            <option>Tijat</option><option>Prvić</option><option>Zlarin</option>
+          </select>
+          <span class="field-error" id="err-apartment" hidden></span>
+        </div>
+        <div class="field">
+          <label for="inq-arrival" data-i18n="inquiry.arrival">Arrival</label>
+          <input id="inq-arrival" type="date" required aria-describedby="err-arrival">
+          <span class="field-error" id="err-arrival" hidden></span>
+        </div>
+        <div class="field">
+          <label for="inq-departure" data-i18n="inquiry.departure">Departure</label>
+          <input id="inq-departure" type="date" required aria-describedby="err-departure">
+          <span class="field-error" id="err-departure" hidden></span>
+        </div>
+        <div class="field">
+          <label for="inq-adults" data-i18n="inquiry.adults">Adults</label>
+          <input id="inq-adults" type="number" value="2" min="1" step="1" required aria-describedby="err-adults">
+          <span class="field-error" id="err-adults" hidden></span>
+        </div>
+        <div class="field">
+          <label for="inq-children" data-i18n="inquiry.children">Children</label>
+          <input id="inq-children" type="number" value="0" min="0" step="1" required aria-describedby="err-children">
+          <span class="field-error" id="err-children" hidden></span>
+        </div>
+        <div class="field field-wide">
+          <label for="inq-name" data-i18n="inquiry.nameLabel">Your name (optional)</label>
+          <input id="inq-name" type="text" autocomplete="name">
+        </div>
+        <div class="field field-wide">
+          <label for="inq-message" data-i18n="inquiry.messageLabel">Message (optional)</label>
+          <textarea id="inq-message" rows="3" maxlength="1000"></textarea>
+        </div>
+      </div>
+      <p data-i18n="inquiry.sendHelp">Your email app will open with a draft for you to send.</p>
+      <div class="form-actions">
+        <button type="submit" class="button button-primary" data-i18n="inquiry.prepare">Prepare email inquiry</button>
+        <button type="button" class="button button-secondary" id="inquiry-copy" data-i18n="inquiry.copy">Copy inquiry text</button>
+      </div>
+      <p id="inquiry-status" role="status" aria-live="polite"></p>
+      <div class="field" id="inquiry-manual" hidden>
+        <label for="inquiry-draft" data-i18n="inquiry.manual">Select and copy your inquiry</label>
+        <textarea id="inquiry-draft" readonly rows="8"></textarea>
+      </div>
+    </form>
+  </div>
 </section>
+<dialog id="gallery-dialog" class="gallery-dialog" aria-labelledby="gallery-title">
+  <div class="gallery-header">
+  <strong id="gallery-title"></strong>
+  <span id="gallery-count"></span>
+  <button type="button" class="gallery-close" data-i18n-aria-label="inquiry.close" aria-label="Close photo" autofocus>×</button>
+  </div>
+  <figure>
+    <img id="gallery-image" alt="">
+    <figcaption aria-live="polite">
+      <strong id="gallery-caption"></strong>
+      <span id="gallery-description"></span>
+    </figcaption>
+  </figure>
+  <div class="gallery-controls">
+    <button type="button" id="gallery-prev"><span aria-hidden="true">←</span> <span data-i18n="galleryPrevious">Previous</span></button>
+    <button type="button" id="gallery-next"><span data-i18n="galleryNext">Next</span> <span aria-hidden="true">→</span></button>
+  </div>
+</dialog>
+<section id="contact" class="wrap block contact"><div><h2 data-i18n="contactTitle">Your hosts</h2><p data-i18n="contactBody">Lucijana, Marijan and Vesna welcome you to Srima. Get in touch to ask about your stay.</p></div><address class="host-contacts">
+<div class="host-grid">
+<div class="host"><img src="assets/site/lucijana.jpg" width="200" height="200" loading="lazy" decoding="async" alt=""><strong>Lucijana</strong><a href="tel:+385911544936">+385 91 154 4936</a></div>
+<div class="host"><img src="assets/site/marijan.jpg" width="200" height="200" loading="lazy" decoding="async" alt=""><strong>Marijan</strong><a href="tel:+385915926546">+385 91 592 6546</a></div>
+<div class="host"><img src="assets/site/vesna.jpg" width="200" height="200" loading="lazy" decoding="async" alt=""><strong>Vesna</strong></div>
+</div>
+<a href="mailto:info@apartmani-mihic.hr">info@apartmani-mihic.hr</a>
+</address></section>
+</main><footer><div class="wrap"><a class="brand" href="#top"><span class="sun" aria-hidden="true">☼</span> Apartmani Mihić</a><small>© <span id="copyright-year">2026</span> Apartmani Mihić</small></div></footer>
+<script>
+(() => {
+  "use strict";
 
+  // English comes from the visible HTML. The columns below are Croatian, German and Slovenian.
+  const pageCopy = {
+    galleryPrevious: ["Prethodna", "Zurück", "Prejšnja"],
+    galleryNext: ["Sljedeća", "Weiter", "Naslednja"],
+    bedroom: ["Odvojena spavaća soba s bračnim krevetom", "Separates Schlafzimmer mit Doppelbett", "Ločena spalnica z zakonsko posteljo"],
+    sofaTwo: ["Dnevni boravak s trosjedom na razvlačenje koji se pretvara u ležaj za dvoje", "Wohnzimmer mit Dreisitzer, ausziehbar zum Bett für zwei Personen", "Dnevna soba s trosedom, ki se raztegne v ležišče za dve osebi"],
+    bathTub: ["Kupaonica s kadom", "Bad mit Badewanne", "Kopalnica s kadjo"],
+    bathShower: ["Kupaonica s tušem", "Bad mit Dusche", "Kopalnica s prho"],
+    studioBed: ["Bračni krevet i kauč na razvlačenje za jednu osobu u studiju", "Doppelbett und Schlafsofa für eine Person im Studio", "Zakonska postelja in raztegljiv kavč za eno osebo v studiu"],
+    apartmentComfort: ["Klima-uređaj, televizor s digitalnim satelitskim prijamnikom i uključen Wi-Fi.", "Klimaanlage, Fernseher mit digitalem Satellitenempfänger und WLAN inklusive.", "Klimatska naprava, televizor z digitalnim satelitskim sprejemnikom in vključen Wi-Fi."],
+    roomDetails: ["Oprema i fotografije", "Ausstattung und Fotos", "Oprema in fotografije"],
+    tijatPhoto0: ["Blagovaonica", "Essbereich", "Jedilnica"],
+    tijatPhoto1: ["Kauč u dnevnom boravku", "Sofa im Wohnzimmer", "Kavč v dnevni sobi"],
+    tijatPhoto2: ["Šalice i kuhalo za vodu", "Kaffeetassen und Wasserkocher", "Skodelici in grelnik vode"],
+    tijatPhoto3: ["Kupaonica s kadom", "Bad mit Badewanne", "Kopalnica s kadjo"],
+    tijatPhoto4: ["Blagovaonski stol sa žutim stolcima", "Esstisch mit gelben Stühlen", "Jedilna miza z rumenimi stoli"],
+    tijatPhoto5: ["Tlocrt", "Grundriss", "Tloris"],
+    kitchenApartment: ["Kuhinja s pločom, pećnicom, mikrovalnom pećnicom, kuhalom, tosterom, hladnjakom i zamrzivačem.", "Küche mit Kochfeld, Backofen, Mikrowelle, Wasserkocher, Toaster, Kühlschrank und Gefrierfach.", "Kuhinja s kuhalno ploščo, pečico, mikrovalovno pečico, grelnikom vode, opekačem, hladilnikom in zamrzovalnikom."],
+    tijatOutside: ["Na balkonu su stol i pogled preko krovova.", "Auf dem Balkon gibt es einen Tisch und einen Blick über die Dächer.", "Na balkonu sta miza in pogled čez strehe."],
+    prvicPhoto0: ["Dnevni boravak", "Wohnzimmer", "Dnevna soba"],
+    prvicPhoto1: ["Krevet", "Bett", "Postelja"],
+    prvicPhoto2: ["Tlocrt", "Grundriss", "Tloris"],
+    prvicPhoto3: ["Stol i sjedenje", "Tisch und Sitzplätze", "Miza in sedeži"],
+    prvicPhoto4: ["Tuš", "Dusche", "Prha"],
+    prvicPhoto5: ["Prostor s televizorom", "TV-Bereich", "Prostor s televizorjem"],
+    prvicPhoto6: ["Kupaonica", "Badezimmer", "Kopalnica"],
+    prvicOutside: ["Na terasi od 50 m² nalazi se stol za obroke na otvorenom.", "Auf der 50 m² großen Terrasse steht ein Tisch für Mahlzeiten im Freien.", "Na 50 m² veliki terasi je miza za obroke na prostem."],
+    zlarinPhoto0: ["Širi pogled na studio", "Blick ins Studio", "Širši pogled na studio"],
+    zlarinPhoto1: ["Kauč u studiju", "Sofa im Studio", "Kavč v studiu"],
+    zlarinPhoto2: ["Stol na terasi", "Terrassentisch", "Miza na terasi"],
+    zlarinPhoto3: ["Kupaonica s tušem", "Bad mit Dusche", "Kopalnica s prho"],
+    zlarinPhoto4: ["Tlocrt", "Grundriss", "Tloris"],
+    kitchenStudio: ["Kuhinja s pločom, mikrovalnom pećnicom, kuhalom, tosterom, hladnjakom i zamrzivačem.", "Küche mit Kochfeld, Mikrowelle, Wasserkocher, Toaster, Kühlschrank und Gefrierfach.", "Kuhinja s kuhalno ploščo, mikrovalovno pečico, grelnikom vode, opekačem, hladilnikom in zamrzovalnikom."],
+    zlarinOutside: ["Na natkrivenoj prizemnoj terasi uz vrt nalazi se stol.", "Auf der überdachten Erdgeschossterrasse am Garten steht ein Tisch.", "Na pokriti pritlični terasi ob vrtu je miza."],
+    pageTitle: ["Apartmani Mihić · Obiteljski apartmani u Srimi kraj Vodica", "Apartmani Mihić · Ferienwohnungen in Srima, Kroatien", "Apartmani Mihić · Družinski apartmaji v Srimi na Hrvaškem"],
+    pageDescription: [
+      "Upoznajte tri obiteljska apartmana sa zajedničkim maslinikom u blizini plaže u Srimi. Javite se obitelji Mihić za cijenu i slobodne termine.",
+      "Entdecken Sie drei Ferienwohnungen mit gemeinsamem Olivengarten nahe dem Strand von Srima. Familie Mihić beantwortet gerne Ihre Fragen zu Preisen und freien Terminen.",
+      "Spoznajte tri družinske apartmaje s skupnim oljčnim vrtom v bližini plaže v Srimi. Za ceno in proste termine se obrnite na družino Mihić."
+    ],
+    skip: ["Preskoči na sadržaj", "Zum Inhalt springen", "Preskoči na vsebino"],
+    navLabel: ["Glavna navigacija", "Hauptnavigation", "Glavna navigacija"],
+    navApartments: ["Apartmani", "Ferienwohnungen", "Apartmaji"],
+    navGarden: ["Vrt", "Garten", "Vrt"],
+    navLocation: ["Lokacija", "Lage", "Lokacija"],
+    navContact: ["Kontakt", "Kontakt", "Stik"],
+    language: ["Jezik", "Sprache", "Jezik"],
+    navInquiry: ["Upit", "Anfragen", "Povpraševanje"],
+    heroPlace: ["Srima · Dalmacija, Hrvatska", "Srima · Dalmatien, Kroatien", "Srima · Dalmacija, Hrvaška"],
+    heroLead: ["Nadomak mora,", "Am Meer,", "Blizu morja,"],
+    heroAccent: ["u hladu maslina.", "unter Olivenbäumen.", "v senci oljk."],
+    heroIntro: [
+      "Tri obiteljska apartmana, sjenovit vrt i kratka šetnja do Jadrana.",
+      "Drei Ferienwohnungen, ein schattiger Garten und nur ein kurzer Spaziergang bis zur Adria.",
+      "Trije družinski apartmaji, senčen vrt in kratek sprehod do Jadrana."
+    ],
+    choose: ["Istražite apartmane", "Ferienwohnungen ansehen", "Oglejte si apartmaje"],
+    beachFact: ["Plaža · {0} m", "Strand · {0} m", "Plaža · {0} m"],
+    gardenFact: ["Zajednički vrt s maslinama", "Gemeinsamer Olivengarten", "Skupni oljčni vrt"],
+    parkingFact: ["Parking u dvorištu", "Parkplatz im Hof", "Parkirišče na dvorišču"],
+    wifiFact: ["Wi-Fi uključen", "WLAN inklusive", "Wi-Fi je vključen"],
+    apartmentsTitle: ["Naši apartmani", "Unsere Ferienwohnungen", "Naši apartmaji"],
+    apartmentsIntro: [
+      "Odaberite apartman s balkonom, prostranom terasom ili studio uz vrt.",
+      "Wählen Sie zwischen einer Wohnung mit Balkon, einer mit großer Terrasse und einem Studio am Garten.",
+      "Izberite apartma z balkonom, apartma s prostorno teraso ali studio ob vrtu."
+    ],
+    tijatType: ["Apartman sa spavaćom sobom", "Ferienwohnung mit einem Schlafzimmer", "Apartma z eno spalnico"],
+    prvicType: ["Apartman sa spavaćom sobom", "Ferienwohnung mit einem Schlafzimmer", "Apartma z eno spalnico"],
+    zlarinType: ["Studio uz vrt", "Studio am Garten", "Studio ob vrtu"],
+    tijatMeta: ["{0} m² unutarnjeg prostora + balkon od {1} m²", "{0} m² Innenfläche + Balkon mit {1} m²", "{0} m² notranjega prostora + balkon s površino {1} m²"],
+    prvicMeta: ["{0} m² unutarnjeg prostora + terasa od {1} m²", "{0} m² Innenfläche + Terrasse mit {1} m²", "{0} m² notranjega prostora + terasa s površino {1} m²"],
+    zlarinMeta: ["{0} m² unutarnjeg prostora + terasa od {1} m²", "{0} m² Innenfläche + Terrasse mit {1} m²", "{0} m² notranjega prostora + terasa s površino {1} m²"],
+    tijatAsk: ["Upit za Tijat", "Tijat anfragen", "Povpraševanje za Tijat"],
+    prvicAsk: ["Upit za Prvić", "Prvić anfragen", "Povpraševanje za Prvić"],
+    zlarinAsk: ["Upit za Zlarin", "Zlarin anfragen", "Povpraševanje za Zlarin"],
+    gardenTitle: ["Život u vrtu", "Zeit im Garten", "Življenje na vrtu"],
+    gardenBody: [
+      "Okupite se uz roštilj ili se udobno smjestite u ležaljku pod maslinama dok se djeca igraju u kućici s toboganom.",
+      "Grillen Sie gemeinsam oder machen Sie es sich auf einer Liege unter den Olivenbäumen bequem, während die Kinder das Spielhaus mit Rutsche erkunden.",
+      "Zberite se ob žaru ali pa se namestite na ležalniku v senci oljk, medtem ko otroci raziskujejo igralno hišico s toboganom."
+    ],
+    playLink: ["Pogledajte igralište", "Spielplatz ansehen", "Oglejte si igrišče"],
+    locationTitle: ["Uz Jadran", "An der Adria", "Ob Jadranu"],
+    locationBody: [
+      "Nalazimo se u Srimi, primorskom mjestu kraj Vodica. Do plaže ima oko {0} m, do najbliže trgovine {1} m, a do centra Vodica {2} km.",
+      "Sie finden uns in Srima, einem Küstenort bei Vodice. Zum Strand sind es rund {0} m, zum nächsten Geschäft {1} m und ins Zentrum von Vodice {2} km.",
+      "Najdete nas v Srimi, obmorskem kraju pri Vodicah. Do plaže je približno {0} m, do najbližje trgovine {1} m, do središča Vodic pa {2} km."
+    ],
+    mapLink: ["Pronađite Srimu na karti", "Srima auf der Karte ansehen", "Poiščite Srimo na zemljevidu"],
+    contactTitle: ["Vaši domaćini", "Ihre Gastgeber", "Vaši gostitelji"],
+    contactBody: [
+      "U Srimi vas dočekuju Lucijana, Marijan i Vesna. Javite nam se za sve što vas zanima o boravku.",
+      "Lucijana, Marijan und Vesna heißen Sie in Srima willkommen. Bei Fragen zu Ihrem Aufenthalt melden Sie sich gerne bei uns.",
+      "V Srimi vas pričakujejo Lucijana, Marijan in Vesna. Z veseljem vam odgovorimo na vprašanja o bivanju."
+    ],
+    "alt-garden": ["Masline i ležaljke ispred obiteljskih apartmana", "Olivenbäume und Liegestühle vor den Ferienwohnungen", "Oljke in ležalniki pred družinskimi apartmaji"],
+    "alt-tijat-balcony": ["Stol na balkonu apartmana Tijat s pogledom na krovove", "Tisch auf dem Balkon der Wohnung Tijat mit Blick über die Dächer", "Miza na balkonu apartmaja Tijat s pogledom na strehe"],
+    "alt-tijat-room": ["Bračni krevet u apartmanu Tijat", "Doppelbett in der Wohnung Tijat", "Zakonska postelja v apartmaju Tijat"],
+    "alt-tijat-kitchen": ["Kuhinja i blagovaonski stol u apartmanu Tijat", "Küche mit Esstisch in der Wohnung Tijat", "Kuhinja z jedilno mizo v apartmaju Tijat"],
+    "alt-prvic-terrace": ["Stol i stolice na terasi apartmana Prvić", "Tisch und Stühle auf der Terrasse der Wohnung Prvić", "Miza in stoli na terasi apartmaja Prvić"],
+    "alt-prvic-room": ["Bračni krevet u apartmanu Prvić", "Doppelbett in der Wohnung Prvić", "Zakonska postelja v apartmaju Prvić"],
+    "alt-prvic-living": ["Blagovaonski stol i kauč u apartmanu Prvić", "Esstisch und Sofa in der Wohnung Prvić", "Jedilna miza in kavč v apartmaju Prvić"],
+    "alt-zlarin-veranda": ["Natkrivena prizemna terasa uz studio Zlarin", "Überdachte Terrasse im Erdgeschoss am Studio Zlarin", "Pokrita pritlična terasa ob studiu Zlarin"],
+    "alt-zlarin-room": ["Bračni krevet u studiju Zlarin", "Doppelbett im Studio Zlarin", "Zakonska postelja v studiu Zlarin"],
+    "alt-zlarin-kitchen": ["Kuhinja u studiju Zlarin", "Küche im Studio Zlarin", "Kuhinja v studiu Zlarin"],
+    "alt-barbecue": ["Vrtni roštilj i stol u hladu maslina", "Grill und Tisch im Schatten der Olivenbäume", "Vrtni žar in miza v senci oljk"],
+    "alt-play": ["Dječja kućica s toboganom u vrtu", "Spielhaus mit Rutsche im Garten", "Otroška hišica s toboganom na vrtu"],
+    "alt-beach": ["Obala i suncobrani na plaži u Srimi", "Ufer und Sonnenschirme am Strand von Srima", "Obala in senčniki na plaži v Srimi"]
+  };
+  const supported = ["en", "hr", "de", "sl"];
+  const storageKey = "mihic.language";
+  const attributes = [
+    ["data-i18n", null],
+    ["data-i18n-alt", "alt"],
+    ["data-i18n-aria-label", "aria-label"],
+    ["data-i18n-content", "content"],
+    ["data-i18n-placeholder", "placeholder"],
+    ["data-i18n-title", "title"]
+  ];
+  const english = Object.create(null);
+  const bindings = [];
 
-<section id="tijat">
-    <div class="container">
-        <div class="row">
-            <div style="position: relative;">
-                <img class="img-responsive" src="srima/tijat/_cover.jpg" />
-                <h2 class="section-heading" style="position:absolute;left:0;bottom:0;">
-                    <span style="color:black; padding: 15px; background: rgba(255, 255, 255, 0.75);">Apartment Tijat</span>
-                </h2>
-            </div>
-            <div id="apcard">
-                <div>
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/tijat.gif"/></td>
-        <td>one-bedroom apartment with 38 m<sup>2</sup> of inside area</td>
-    </tr>
-    <tr>
-        <td><img src="icons/balcony.gif"/></td>
-        <td>a long balcony (8 m<sup>2</sup>)</td>
-    </tr>
-    <tr>
-        <td><img src="icons/bedroom.gif"/></td>
-        <td>bedroom with a queen-size bed</td>
-    </tr>
-    <tr>
-        <td><img src="icons/livingroom.gif"/></td>
-        <td>living room with a sofa turning into a two-person bed</td>
-    </tr>
-    <tr>
-        <td><img src="icons/kitchenL.gif"/></td>
-        <td>equipped kitchen (stove, oven, kettle, toaster, microwave, refrigerator and freezer)</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
+  function resolveLanguage(historyLanguage) {
+    const explicit = new URL(location.href).searchParams.get("lang");
+    if (supported.includes(explicit)) return explicit;
+    if (supported.includes(historyLanguage)) return historyLanguage;
+    try {
+      const saved = localStorage.getItem(storageKey);
+      if (supported.includes(saved)) return saved;
+    } catch { /* The browser may disable storage. */ }
+    for (const locale of navigator.languages || [navigator.language]) {
+      const base = (locale || "").toLowerCase().split("-")[0];
+      if (supported.includes(base)) return base;
+    }
+    return "en";
+  }
 
-                        </div>
-                        <div class="col-sm-6">
-                            <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/bathtub.gif"/></td>
-        <td>bathroom with a bathtub</td>
-    </tr>
-    <tr>
-        <td><img src="icons/sattv.gif"/></td>
-        <td>TV set with a digital satellite receiver</td>
-    </tr>
-    <tr>
-        <td><img src="icons/ac.gif"/></td>
-        <td>air condition</td>
-    </tr>
-    <tr>
-        <td><img src="icons/internet.gif"/></td>
-        <td>Broadband Internet wireless access included in price</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
+  function translate(key, lang = document.documentElement.lang) {
+    const inquiryCopy = window.inquiryTranslations;
+    const formString = inquiryCopy?.[lang]?.[key];
+    if (formString !== undefined) return formString;
+    if (lang !== "en" && Object.hasOwn(pageCopy, key)) {
+      const value = pageCopy[key][supported.indexOf(lang) - 1];
+      if (value) {
+        // Keep dimensions and distances in the source HTML when translating their units and labels.
+        const numbers = english[key]?.match(/\d+/g) || [];
+        return value.replace(/\{(\d+)\}/g, (_, index) => numbers[index]);
+      }
+    }
+    return english[key] ?? inquiryCopy?.en?.[key] ?? "";
+  }
 
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="clearfix"></div>
-            <div class="row gallery">
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/tlocrt.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/tlocrt.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/kauc.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/kauc.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/kupaonica.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/kupaonica.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/kuhinja2.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/kuhinja2.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/blagovaonica.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/blagovaonica.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/spavaca.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/spavaca.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/pogled.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/pogled.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/kava.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/kava.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/stol.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/stol.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/tijat/balkon2.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/tijat/balkon2.mala.jpg" title=""/>
-                    </a>
-                </div>
-                
-                
-                
-                
-                
-                
-                
-                
-                
-            </div>
-            <div>
-                <h3 class="text-center">Price list</h3>
-                <table align="center" class="mainTable">
-                    <tbody>
-                    <tr>
-                        <td class="headerCell"> - 31.05.</td>
-                        <td class="headerCell">01.06. - 30.06.</td>
-                        <td class="headerCell">01.07. - 24.07.</td>
-                        <td class="headerCell">25.07. - 14.08.</td>
-                        <td class="headerCell">15.08. - 31.08.</td>
-                        <td class="headerCell">01.09. - 14.09.</td>
-                        <td class="headerCell">15.09. - </td>
-                    </tr>
-                    <tr>
-                        <td class="itemCell" >
-                            <b>40</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>50</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>75</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>80</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>75</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>50</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>40</b> <span>€/day</span>
-                        </td>
-                    </tr>
-                    </tbody>
-                </table>
-            </div>
-            <ul>
-                <li>List price includes all taxes and normal room expenses.</li>
-                <li>For stays up to three nights the price is 30% heigher.</li>
-                <li>Check in: 14:00, check out: 10:00</li>
-            </ul>
-        </div>
-    </div>
-</section>
+  function applyLanguage(lang) {
+    document.documentElement.lang = lang;
+    for (const {element, attribute, key} of bindings) {
+      const value = translate(key, lang);
+      if (attribute) element.setAttribute(attribute, value);
+      else element.textContent = value;
+    }
+    const select = document.getElementById("language");
+    if (select) select.value = lang;
+    document.dispatchEvent(new CustomEvent("site:language", {detail: {lang}}));
+  }
 
-<section id="prvic">
-    <div class="container">
-        <div class="row">
-            <div style="position: relative;">
-                <img class="img-responsive" src="srima/prvic/_cover.jpg" />
-                <h2 class="section-heading" style="position:absolute;left:0;bottom:0;">
-                    <span style="color:black; padding: 15px; background: rgba(255, 255, 255, 0.75);">Apartment Prvic</span>
-                </h2>
-            </div>
-            <div id="apcard">
-                <div>
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/prvic.gif"/></td>
-        <td>one-bedroom apartment with 37 m<sup>2</sup> of inside area</td>
-    </tr>
-    <tr>
-        <td><img src="icons/lterrace.gif"/></td>
-        <td>a large terrace (50 m<sup>2</sup>)</td>
-    </tr>
-    <tr>
-        <td><img src="icons/bedroom.gif"/></td>
-        <td>bedroom with a queen-size bed</td>
-    </tr>
-    <tr>
-        <td><img src="icons/livingroom.gif"/></td>
-        <td>living room with a sofa turning into a two-person bed</td>
-    </tr>
-    <tr>
-        <td><img src="icons/kitchenL.gif"/></td>
-        <td>equipped kitchen (stove, oven, kettle, toaster, microwave, refrigerator and freezer)</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
+  function chooseLanguage(lang) {
+    if (!supported.includes(lang)) return;
+    const url = new URL(location.href);
+    if (url.searchParams.get("lang") !== lang) {
+      // Remember the active language of a URL without a query for Back navigation.
+      history.replaceState({...history.state, mihicLang: document.documentElement.lang}, "");
+      url.searchParams.set("lang", lang);
+      history.pushState({mihicLang: lang}, "", url.href);
+    }
+    try { localStorage.setItem(storageKey, lang); } catch { /* Optional preference. */ }
+    applyLanguage(lang);
+  }
 
-                        </div>
-                        <div class="col-sm-6">
-                            <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/bathshower.gif"/></td>
-        <td>bathroom with a shower</td>
-    </tr>
-    <tr>
-        <td><img src="icons/sattv.gif"/></td>
-        <td>TV set with a digital satellite receiver</td>
-    </tr>
-    <tr>
-        <td><img src="icons/ac.gif"/></td>
-        <td>air condition</td>
-    </tr>
-    <tr>
-        <td><img src="icons/internet.gif"/></td>
-        <td>Broadband Internet wireless access included in price</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
+  window.siteI18n = {t: translate};
+  function initialise() {
+    for (const [marker, attribute] of attributes) {
+      for (const element of document.querySelectorAll("[" + marker + "]")) {
+        const key = element.getAttribute(marker);
+        english[key] = attribute ? element.getAttribute(attribute) : element.textContent;
+        bindings.push({element, attribute, key});
+      }
+    }
+    for (const key of Object.keys(english)) {
+      if (!supported.slice(1).every((lang, i) => pageCopy[key]?.[i] || window.inquiryTranslations?.[lang]?.[key])) {
+        console.warn("Missing translation:", key);
+      }
+    }
+    applyLanguage(resolveLanguage(history.state?.mihicLang));
+    document.getElementById("language")?.addEventListener("change", event => chooseLanguage(event.target.value));
+    window.addEventListener("popstate", event => applyLanguage(resolveLanguage(event.state?.mihicLang)));
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initialise, {once: true});
+  else initialise();
+})();
+</script>
+<script>
+  window.inquiryTranslations = {
+    en: {
+      "inquiry.title": "Ask about your stay",
+      "inquiry.intro": "Tell us when you would like to visit. We’ll reply with the price and availability for your dates.",
+      "inquiry.apartment": "Apartment", "inquiry.choose": "Choose an apartment",
+      "inquiry.arrival": "Arrival", "inquiry.departure": "Departure",
+      "inquiry.adults": "Adults", "inquiry.children": "Children",
+      "inquiry.nameLabel": "Your name (optional)", "inquiry.messageLabel": "Message (optional)",
+      "inquiry.name": "Name", "inquiry.message": "Message",
+      "inquiry.sendHelp": "Your email app will open with a draft for you to send.",
+      "inquiry.prepare": "Prepare email inquiry", "inquiry.copy": "Copy inquiry text",
+      "inquiry.manual": "Select and copy your inquiry", "inquiry.copied": "Inquiry copied.",
+      "inquiry.close": "Close photo",
+      "inquiry.errApartment": "Choose an apartment.",
+      "inquiry.errArrival": "Enter your arrival date.", "inquiry.errDeparture": "Enter your departure date.",
+      "inquiry.errOrder": "Departure must be after arrival.",
+      "inquiry.errAdults": "Enter a whole number of adults, at least one.",
+      "inquiry.errChildren": "Enter a whole number of children, zero or more.",
+      "inquiry.subject": "Stay inquiry", "inquiry.hello": "Hello,",
+      "inquiry.request": "Could you let me know whether the apartment is available and the total price for these dates?",
+      "inquiry.thanks": "Thank you!"
+    },
+    hr: {
+      "inquiry.title": "Pošaljite upit za boravak",
+      "inquiry.intro": "Javite nam kada biste željeli doći. Odgovorit ćemo vam s informacijama o cijeni i raspoloživosti za vaš termin.",
+      "inquiry.apartment": "Apartman", "inquiry.choose": "Odaberite apartman",
+      "inquiry.arrival": "Dolazak", "inquiry.departure": "Odlazak",
+      "inquiry.adults": "Odrasli", "inquiry.children": "Djeca",
+      "inquiry.nameLabel": "Vaše ime (neobavezno)", "inquiry.messageLabel": "Poruka (neobavezno)",
+      "inquiry.name": "Ime", "inquiry.message": "Poruka",
+      "inquiry.sendHelp": "Otvorit će se vaš program za e-poštu s pripremljenom porukom koju sami šaljete.",
+      "inquiry.prepare": "Pripremi e-mail upit", "inquiry.copy": "Kopiraj tekst upita",
+      "inquiry.manual": "Označite i kopirajte tekst upita", "inquiry.copied": "Tekst upita je kopiran.",
+      "inquiry.close": "Zatvori fotografiju",
+      "inquiry.errApartment": "Odaberite apartman.",
+      "inquiry.errArrival": "Unesite datum dolaska.", "inquiry.errDeparture": "Unesite datum odlaska.",
+      "inquiry.errOrder": "Datum odlaska mora biti nakon datuma dolaska.",
+      "inquiry.errAdults": "Unesite cijeli broj odraslih osoba, najmanje jednu.",
+      "inquiry.errChildren": "Unesite cijeli broj djece, nula ili više.",
+      "inquiry.subject": "Upit za boravak", "inquiry.hello": "Dobar dan,",
+      "inquiry.request": "Molim vas, javite mi je li apartman slobodan u ovom terminu i koja je ukupna cijena boravka.",
+      "inquiry.thanks": "Hvala!"
+    },
+    de: {
+      "inquiry.title": "Aufenthalt anfragen",
+      "inquiry.intro": "Teilen Sie uns Ihren Reisewunsch mit. Wir geben Ihnen Auskunft über Preis und Verfügbarkeit für Ihren Zeitraum.",
+      "inquiry.apartment": "Ferienwohnung", "inquiry.choose": "Ferienwohnung auswählen",
+      "inquiry.arrival": "Anreise", "inquiry.departure": "Abreise",
+      "inquiry.adults": "Erwachsene", "inquiry.children": "Kinder",
+      "inquiry.nameLabel": "Ihr Name (optional)", "inquiry.messageLabel": "Nachricht (optional)",
+      "inquiry.name": "Name", "inquiry.message": "Nachricht",
+      "inquiry.sendHelp": "Ihr E-Mail-Programm öffnet sich mit einem Entwurf, den Sie selbst versenden.",
+      "inquiry.prepare": "E-Mail-Anfrage vorbereiten", "inquiry.copy": "Anfragetext kopieren",
+      "inquiry.manual": "Text der Anfrage markieren und kopieren", "inquiry.copied": "Anfragetext kopiert.",
+      "inquiry.close": "Foto schließen",
+      "inquiry.errApartment": "Bitte wählen Sie eine Ferienwohnung.",
+      "inquiry.errArrival": "Bitte geben Sie das Anreisedatum ein.", "inquiry.errDeparture": "Bitte geben Sie das Abreisedatum ein.",
+      "inquiry.errOrder": "Die Abreise muss nach der Anreise liegen.",
+      "inquiry.errAdults": "Bitte geben Sie eine ganze Zahl ab eins ein.",
+      "inquiry.errChildren": "Bitte geben Sie eine ganze Zahl ab null ein.",
+      "inquiry.subject": "Anfrage zum Aufenthalt", "inquiry.hello": "Guten Tag,",
+      "inquiry.request": "Ist die Ferienwohnung in diesem Zeitraum verfügbar? Bitte teilen Sie mir den Gesamtpreis für den Aufenthalt mit.",
+      "inquiry.thanks": "Vielen Dank!"
+    },
+    sl: {
+      "inquiry.title": "Pošljite povpraševanje",
+      "inquiry.intro": "Sporočite nam, kdaj bi nas želeli obiskati. Odgovorili vam bomo s podatki o ceni in razpoložljivosti za izbrani termin.",
+      "inquiry.apartment": "Apartma", "inquiry.choose": "Izberite apartma",
+      "inquiry.arrival": "Prihod", "inquiry.departure": "Odhod",
+      "inquiry.adults": "Odrasli", "inquiry.children": "Otroci",
+      "inquiry.nameLabel": "Vaše ime (neobvezno)", "inquiry.messageLabel": "Sporočilo (neobvezno)",
+      "inquiry.name": "Ime", "inquiry.message": "Sporočilo",
+      "inquiry.sendHelp": "Odprl se bo vaš e-poštni program z osnutkom sporočila, ki ga pošljete sami.",
+      "inquiry.prepare": "Pripravi e-poštno povpraševanje", "inquiry.copy": "Kopiraj besedilo povpraševanja",
+      "inquiry.manual": "Označite in kopirajte besedilo povpraševanja", "inquiry.copied": "Besedilo povpraševanja je kopirano.",
+      "inquiry.close": "Zapri fotografijo",
+      "inquiry.errApartment": "Izberite apartma.",
+      "inquiry.errArrival": "Vnesite datum prihoda.", "inquiry.errDeparture": "Vnesite datum odhoda.",
+      "inquiry.errOrder": "Datum odhoda mora biti po datumu prihoda.",
+      "inquiry.errAdults": "Vnesite celo število odraslih, vsaj eno.",
+      "inquiry.errChildren": "Vnesite celo število otrok, nič ali več.",
+      "inquiry.subject": "Povpraševanje o bivanju", "inquiry.hello": "Pozdravljeni,",
+      "inquiry.request": "Prosim, sporočite mi, ali je apartma v izbranem terminu prost in kakšna je skupna cena bivanja.",
+      "inquiry.thanks": "Hvala!"
+    }
+  };
 
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="clearfix"></div>
-            <div class="row gallery">
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/prvic.tlocrt.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/prvic.tlocrt.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/terasa.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/terasa.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/boravak.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/boravak.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/spavaca.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/spavaca.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/tv.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/tv.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/dnevni.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/dnevni.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/krevet.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/krevet.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/stol2.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/stol2.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/tus.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/tus.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/wc2.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/wc2.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/prvic/dnevni.long.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/prvic/dnevni.long.mala.jpg" title=""/>
-                    </a>
-                </div>
-                
-                
-                
-                
-                
-                
-                
-                
-                
-            </div>
-            <div>
-                <h3 class="text-center">Price list</h3>
-                <table align="center" class="mainTable">
-                    <tbody>
-                    <tr>
-                        <td class="headerCell"> - 31.05.</td>
-                        <td class="headerCell">01.06. - 30.06.</td>
-                        <td class="headerCell">01.07. - 24.07.</td>
-                        <td class="headerCell">25.07. - 14.08.</td>
-                        <td class="headerCell">15.08. - 31.08.</td>
-                        <td class="headerCell">01.09. - 14.09.</td>
-                        <td class="headerCell">15.09. - </td>
-                    </tr>
-                    <tr>
-                        <td class="itemCell" >
-                            <b>40</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>50</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>75</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>80</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>75</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>50</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>40</b> <span>€/day</span>
-                        </td>
-                    </tr>
-                    </tbody>
-                </table>
-            </div>
-            <ul>
-                <li>List price includes all taxes and normal room expenses.</li>
-                <li>For stays up to three nights the price is 30% heigher.</li>
-                <li>Check in: 14:00, check out: 10:00</li>
-            </ul>
-        </div>
-    </div>
-</section>
+  document.addEventListener("DOMContentLoaded", () => {
+    const form = document.getElementById("inquiry-form");
+    const manual = document.getElementById("inquiry-manual");
+    const draft = document.getElementById("inquiry-draft");
+    const status = document.getElementById("inquiry-status");
+    const fields = Object.fromEntries(
+      ["apartment", "arrival", "departure", "adults", "children", "name", "message"]
+        .map(key => [key, document.getElementById("inq-" + key)])
+    );
+    const text = key => window.siteI18n.t("inquiry." + key);
+    let submitted = false;
+    let copyRevision = 0;
 
-<section id="zlarin">
-    <div class="container">
-        <div class="row">
-            <div style="position: relative;">
-                <img class="img-responsive" src="srima/zlarin/_cover.jpg" />
-                <h2 class="section-heading" style="position:absolute;left:0;bottom:0;">
-                    <span style="color:black; padding: 15px; background: rgba(255, 255, 255, 0.75);">Apartment Zlarin</span>
-                </h2>
-            </div>
-            <div id="apcard">
-                <div>
-                    <div class="row">
-                        <div class="col-sm-6">
-                            <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/zlarin.gif"/></td>
-        <td>studio apartment with 20 m<sup>2</sup> of inside area</td>
-    </tr>
-    <tr>
-        <td><img src="icons/sterrace.gif"/></td>
-        <td>a ground-level terrace (10 m<sup>2</sup>) by the garden</td>
-    </tr>
-    <tr>
-        <td><img src="icons/bedplus1.gif"/></td>
-        <td>queen-size bed and a sofa turning into a one-person bed</td>
-    </tr>
-    <tr>
-        <td><img src="icons/kitchenM.gif"/></td>
-        <td>equipped kitchen (stove, kettle, toaster, microwave, refrigerator and freezer)</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
+    function validate(focusInvalid = false) {
+      const { apartment, arrival, departure, adults, children } = fields;
+      const problems = {};
+      if (!apartment.value) problems.apartment = "errApartment";
+      if (!Number.isFinite(arrival.valueAsNumber)) problems.arrival = "errArrival";
+      if (!Number.isFinite(departure.valueAsNumber)) problems.departure = "errDeparture";
+      else if (departure.valueAsNumber <= arrival.valueAsNumber) problems.departure = "errOrder";
+      if (!Number.isSafeInteger(adults.valueAsNumber) || adults.valueAsNumber < 1) problems.adults = "errAdults";
+      if (!Number.isSafeInteger(children.valueAsNumber) || children.valueAsNumber < 0) problems.children = "errChildren";
 
-                        </div>
-                        <div class="col-sm-6">
-                            <table class="features">
-    <tbody>
-    <tr>
-        <td><img src="icons/bathshower.gif"/></td>
-        <td>bathroom with a shower</td>
-    </tr>
-    <tr>
-        <td><img src="icons/sattv.gif"/></td>
-        <td>TV set with a digital satellite receiver</td>
-    </tr>
-    <tr>
-        <td><img src="icons/ac.gif"/></td>
-        <td>air condition</td>
-    </tr>
-    <tr>
-        <td><img src="icons/internet.gif"/></td>
-        <td>Broadband Internet wireless access included in price</td>
-    </tr>
-    
-    
-    </tbody>
-</table>
+      for (const key of ["apartment", "arrival", "departure", "adults", "children"]) {
+        const error = document.getElementById("err-" + key);
+        const message = problems[key];
+        error.hidden = !message;
+        error.textContent = message ? text(message) : "";
+        if (message) fields[key].setAttribute("aria-invalid", "true");
+        else fields[key].removeAttribute("aria-invalid");
+      }
+      const firstInvalid = Object.keys(problems)[0];
+      if (firstInvalid && focusInvalid) fields[firstInvalid].focus();
+      return !firstInvalid;
+    }
 
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="clearfix"></div>
-            <div class="row gallery">
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/krevet.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/krevet.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/sofa.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/sofa.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/kuhinja.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/kuhinja.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/veranda-vrt.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/veranda-vrt.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/wc.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/wc.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/jug.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/jug.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/veranda-stol.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/veranda-stol.mala.jpg" title=""/>
-                    </a>
-                </div>
-                <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                    <a href="srima/zlarin/zlarin.tlocrt.jpg" target="_blank" data-lightbox="-1344396002">
-                        <img class="img-responsive" src="srima/zlarin/zlarin.tlocrt.mala.jpg" title=""/>
-                    </a>
-                </div>
-                
-                
-                
-                
-                
-                
-                
-                
-                
-            </div>
-            <div>
-                <h3 class="text-center">Price list</h3>
-                <table align="center" class="mainTable">
-                    <tbody>
-                    <tr>
-                        <td class="headerCell"> - 31.05.</td>
-                        <td class="headerCell">01.06. - 30.06.</td>
-                        <td class="headerCell">01.07. - 24.07.</td>
-                        <td class="headerCell">25.07. - 14.08.</td>
-                        <td class="headerCell">15.08. - 31.08.</td>
-                        <td class="headerCell">01.09. - 14.09.</td>
-                        <td class="headerCell">15.09. - </td>
-                    </tr>
-                    <tr>
-                        <td class="itemCell" >
-                            <b>30</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>40</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>60</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>65</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>60</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>40</b> <span>€/day</span>
-                        </td>
-                        <td class="itemCell" >
-                            <b>30</b> <span>€/day</span>
-                        </td>
-                    </tr>
-                    </tbody>
-                </table>
-            </div>
-            <ul>
-                <li>List price includes all taxes and normal room expenses.</li>
-                <li>For stays up to three nights the price is 30% heigher.</li>
-                <li>Check in: 14:00, check out: 10:00</li>
-            </ul>
-        </div>
-    </div>
-</section>
+    function buildInquiry() {
+      const { apartment, arrival, departure, adults, children, name, message } = fields;
+      const dates = new Intl.DateTimeFormat(document.documentElement.lang, {
+        day: "numeric", month: "short", year: "numeric", timeZone: "UTC"
+      });
+      const start = dates.format(arrival.valueAsNumber);
+      const end = dates.format(departure.valueAsNumber);
+      const subject = [text("subject"), apartment.value, start + " – " + end].join(" · ");
+      const lines = [
+        text("hello"), "", text("request"), "",
+        text("apartment") + ": " + apartment.value, text("arrival") + ": " + start,
+        text("departure") + ": " + end, text("adults") + ": " + adults.value,
+        text("children") + ": " + children.value
+      ];
+      if (message.value.trim()) lines.push("", text("message") + ": " + message.value.trim());
+      lines.push("", text("thanks"));
+      if (name.value.trim()) lines.push(name.value.trim());
+      return { subject, body: lines.join("\r\n") };
+    }
 
+    function resetOutput() {
+      copyRevision++;
+      status.textContent = "";
+      manual.hidden = true;
+      draft.value = "";
+    }
 
-<section id="house" class="bg-light-gray">
-    <div class="container">
-        <div class="row">
-            <div style="position: relative;">
-                <img class="img-responsive" src="srima/kuca/vrt-panorama.jpg"/>
-                <h2 class="section-heading" style="position:absolute;left:0;bottom:0;">
-              <span style="color:black; padding: 15px; background: rgba(255, 255, 255, 0.75);">More than an apartment</span>
-                </h2>
-            </div>
-        </div>
-        <h3 class="section-subheading text-muted">In our olive garden there is a barbecue house with a table in the shade, just waiting for you. There is also a playhouse for kids and deck chairs for everyone.</h3>
-        <div class="row gallery">
-            <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                <a href="srima/kuca/igraliste.jpg" target="_blank" data-lightbox="-1044164236">
-                    <img class="img-responsive" src="srima/kuca/igraliste.mala.jpg" title="" />
-                </a>
-            </div>
-            <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                <a href="srima/kuca/tobogan.jpg" target="_blank" data-lightbox="-1044164236">
-                    <img class="img-responsive" src="srima/kuca/tobogan.mala.jpg" title="" />
-                </a>
-            </div>
-            <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                <a href="srima/kuca/rostilj-total.jpg" target="_blank" data-lightbox="-1044164236">
-                    <img class="img-responsive" src="srima/kuca/rostilj-total.mala.jpg" title="" />
-                </a>
-            </div>
-            <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                <a href="srima/kuca/rostilj-p.jpg" target="_blank" data-lightbox="-1044164236">
-                    <img class="img-responsive" src="srima/kuca/rostilj-p.mala.jpg" title="" />
-                </a>
-            </div>
-            <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                <a href="srima/kuca/peka.jpg" target="_blank" data-lightbox="-1044164236">
-                    <img class="img-responsive" src="srima/kuca/peka.mala.jpg" title="" />
-                </a>
-            </div>
-            <div class="col-lg-2 col-md-3 col-sm-4 col-xs-6 portfolio-item">
-                <a href="srima/kuca/plaza.jpg" target="_blank" data-lightbox="-1044164236">
-                    <img class="img-responsive" src="srima/kuca/plaza.mala.jpg" title="" />
-                </a>
-            </div>
-            
-            
-            
-            
-            
-        </div>
-    </div>
-</section>
+    form.addEventListener("input", () => {
+      resetOutput();
+      if (submitted) validate();
+    });
 
+    document.querySelectorAll("a[data-apartment]").forEach(link => {
+      link.addEventListener("click", event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        fields.apartment.value = link.dataset.apartment;
+        resetOutput();
+        if (submitted) validate();
+        // Retain native hash navigation and its browser history entry.
+        requestAnimationFrame(() => fields.arrival.focus({ preventScroll: true }));
+      });
+    });
 
-<section id="team">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12 text-center">
-                <h2 class="section-heading">We are your hosts</h2>
-                <h3 class="section-subheading text-muted">Call us for any questions, or write to us at <a href='mailto:info@apartmani-mihic.hr'>info@apartmani-mihic.hr</a>. We are looking forward to have you in our house.</h3>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-sm-4">
-                <div class="team-member">
-                    <img src="img/lucijana.jpg" class="img-responsive img-circle" alt=""/>
-                    <h4>Lucijana</h4>
-                    <p class="text-muted">091/1544-936</p>
-                </div>
-            </div>
-            <div class="col-sm-4">
-                <div class="team-member">
-                    <img src="img/marijan.jpg" class="img-responsive img-circle" alt=""/>
-                    <h4>Marijan</h4>
-                    <p class="text-muted">091/5926-546</p>
-                </div>
-            </div>
-            <div class="col-sm-4">
-                <div class="team-member">
-                    <img src="img/vesna.jpg" class="img-responsive img-circle" alt=""/>
-                    <h4>Vesna</h4>
-                    <p class="text-muted"></p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      submitted = true;
+      resetOutput();
+      if (!validate(true)) return;
+      const { subject, body } = buildInquiry();
+      const recipient = document.getElementById("inquiry-email").href;
+      window.location.href = recipient + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    });
 
+    document.getElementById("inquiry-copy").addEventListener("click", async () => {
+      submitted = true;
+      resetOutput();
+      if (!validate(true)) return;
+      const revision = copyRevision;
+      const { subject, body } = buildInquiry();
+      const message = subject + "\r\n\r\n" + body;
+      try {
+        await navigator.clipboard.writeText(message);
+        if (revision === copyRevision) status.textContent = text("copied");
+      } catch {
+        if (revision !== copyRevision) return;
+        manual.hidden = false;
+        draft.value = message;
+        draft.focus();
+        draft.select();
+      }
+    });
+    form.hidden = false;
 
-<!--section th:replace="contact" /-->
+    const dialog = document.getElementById("gallery-dialog");
+    const photo = document.getElementById("gallery-image");
+    const caption = document.getElementById("gallery-caption");
+    const photoNotes = {
+      "prvicPhoto0": ["From the sofa you can see straight across to the dining table and kitchen.", "S kauča se vidi ravno prema blagovaonskom stolu i kuhinji.", "Vom Sofa blickt man direkt auf Esstisch und Küche.", "S kavča je pogled naravnost proti jedilni mizi in kuhinji."],
+      "prvicPhoto1": ["A colourful bedspread brightens the room beneath the timber ceiling.", "Šareni prekrivač razvedri sobu pod drvenim stropom.", "Eine bunte Tagesdecke bringt Farbe ins Zimmer mit Holzdecke.", "Pisano pregrinjalo poživi sobo z lesenim stropom."],
+      "prvicPhoto2": ["The entrance opens into the living area, with the bedroom at the far end.", "Ulaz vodi u dnevni prostor, a spavaća soba je na drugom kraju apartmana.", "Der Eingang führt in den Wohnbereich, das Schlafzimmer liegt am anderen Ende.", "Vhod vodi v dnevni prostor, spalnica pa je na drugem koncu."],
+      "prvicPhoto3": ["Breakfast is already looking like a good idea.", "Doručak za ovim stolom već zvuči kao dobra ideja.", "An diesem Tisch klingt Frühstück schon nach einer guten Idee.", "Za to mizo se zajtrk že sliši kot dobra zamisel."],
+      "prvicPhoto4": ["The shower is tucked behind a curtain in the blue-tiled bathroom.", "Tuš je iza zavjese u kupaonici s plavim pločicama.", "Die Dusche liegt hinter einem Vorhang im blau gefliesten Bad.", "Prha je za zaveso v kopalnici z modrimi ploščicami."],
+      "prvicPhoto5": ["There’s a mirror and a row of hooks beside the TV cabinet.", "Uz ormarić s televizorom su ogledalo i vješalice.", "Neben dem TV-Schrank hängen ein Spiegel und Garderobenhaken.", "Ob televizijski omarici so ogledalo in obešalniki."],
+      "prvicPhoto6": ["A lit mirror sits above the washbasin against the blue tiles.", "Iznad umivaonika je osvijetljeno ogledalo na zidu s plavim pločicama.", "Über dem Waschbecken hängt ein beleuchteter Spiegel an der blau gefliesten Wand.", "Nad umivalnikom je osvetljeno ogledalo na steni z modrimi ploščicami."],
+      "alt-prvic-living": ["The dining table and the fold-out sofa share one open room.", "Blagovaonski stol i kauč na razvlačenje dijele isti otvoreni prostor.", "Esstisch und Schlafsofa stehen in einem offenen Raum.", "Jedilna miza in raztegljiv kavč sta v skupnem odprtem prostoru."],
+      "alt-prvic-room": ["The double bed has a bedside table on either side.", "S obje strane bračnog kreveta je noćni ormarić.", "Auf beiden Seiten des Doppelbetts steht ein Nachttisch.", "Na obeh straneh zakonske postelje je nočna omarica."],
+      "alt-prvic-terrace": ["The table sits beneath a green shade canopy on the 50 m² terrace.", "Stol na terasi od 50 m² nalazi se pod zelenim sjenilom.", "Der Tisch auf der 50 m² großen Terrasse steht unter einem grünen Sonnensegel.", "Miza na 50 m² veliki terasi stoji pod zelenim senčilom."],
+      "alt-tijat-balcony": ["From the round table on the 8 m² balcony, the view stretches across the rooftops.", "S okruglog stola na balkonu od 8 m² pogled se pruža preko krovova.", "Vom runden Tisch auf dem 8 m² großen Balkon blickt man über die Dächer.", "Od okrogle mize na 8 m² velikem balkonu se odpira pogled čez strehe."],
+      "tijatPhoto0": ["A vase of flowers adds a splash of colour beside the kitchen worktop.", "Buket kraj kuhinjske plohe unosi malo boje za stol.", "Ein Blumenstrauß neben der Arbeitsplatte bringt Farbe auf den Tisch.", "Šopek ob kuhinjskem pultu vnese nekaj barve na mizo."],
+      "tijatPhoto1": ["Light comes into the living room through the glazed door beside the sofa.", "Svjetlo u dnevni boravak ulazi kroz ostakljena vrata kraj kauča.", "Durch die Glastür neben dem Sofa fällt Licht ins Wohnzimmer.", "Svetloba prihaja v dnevno sobo skozi zastekljena vrata ob kavču."],
+      "tijatPhoto2": ["Two cups are ready. Who’s making the first coffee?", "Dvije šalice čekaju. Tko kuha prvu kavu?", "Zwei Tassen stehen bereit. Wer macht den ersten Kaffee?", "Dve skodelici že čakata. Kdo bo skuhal prvo kavo?"],
+      "tijatPhoto3": ["The bathtub runs along the blue-tiled wall beside the window.", "Kada je uz zid s plavim pločicama, odmah kraj prozora.", "Die Badewanne steht an der blau gefliesten Wand neben dem Fenster.", "Kad je ob steni z modrimi ploščicami, tik ob oknu."],
+      "tijatPhoto4": ["A floral tablecloth and yellow chairs brighten this little dining corner.", "Cvjetni stolnjak i žuti stolci razvedravaju mali blagovaonski kutak.", "Eine geblümte Tischdecke und gelbe Stühle beleben die kleine Essecke.", "Cvetlični prt in rumeni stoli poživijo majhen jedilni kotiček."],
+      "tijatPhoto5": ["The plan shows the separate bedroom and the long balcony along one side.", "Tlocrt pokazuje odvojenu spavaću sobu i dugačak balkon uz jednu stranu apartmana.", "Der Grundriss zeigt das separate Schlafzimmer und den langen Balkon an einer Seite.", "Tloris prikazuje ločeno spalnico in dolg balkon ob eni strani."],
+      "alt-tijat-kitchen": ["The worktop runs along one wall, leaving room for a table by the window.", "Radna ploha proteže se uz jedan zid pa uz prozor ostaje mjesta za stol.", "Die Arbeitsplatte verläuft an einer Wand und lässt Platz für einen Tisch am Fenster.", "Delovni pult poteka ob eni steni, pri oknu pa ostane prostor za mizo."],
+      "alt-tijat-room": ["A blue wardrobe stands at the foot of the double bed in the separate bedroom.", "U odvojenoj spavaćoj sobi plavi ormar stoji nasuprot bračnom krevetu.", "Im separaten Schlafzimmer steht ein blauer Schrank gegenüber dem Doppelbett.", "V ločeni spalnici stoji modra omara nasproti zakonske postelje."],
+      "zlarinPhoto0": ["This wide view shows the double bed, sofa and table together in the studio.", "Širi kadar pokazuje bračni krevet, kauč i stol u istoj prostoriji.", "Die weite Ansicht zeigt Doppelbett, Sofa und Tisch im selben Raum.", "Širši pogled pokaže zakonsko posteljo, kavč in mizo v istem prostoru."],
+      "zlarinPhoto1": ["From the foot of the bed you can see the seating area and kitchenette.", "S kraja kreveta vide se kutak za sjedenje i kuhinja.", "Vom Fußende des Bettes blickt man zum Sitzbereich und zur Küchenzeile.", "Z vznožja postelje se vidita sedežni kotiček in kuhinja."],
+      "zlarinPhoto2": ["A little sun, a little shade, and a table for taking it slow.", "Malo sunca, malo hlada i stol za sjedenje bez žurbe.", "Ein bisschen Sonne, ein bisschen Schatten und ein Tisch zum Verweilen.", "Malo sonca, malo sence in miza za trenutke brez naglice."],
+      "zlarinPhoto3": ["Blue tiles frame the washbasin and mirror beside the shower curtain.", "Plave pločice uokviruju umivaonik i ogledalo kraj zavjese za tuš.", "Blaue Fliesen rahmen Waschbecken und Spiegel neben dem Duschvorhang.", "Modre ploščice obdajajo umivalnik in ogledalo ob zavesi za prho."],
+      "zlarinPhoto4": ["The plan places the bathroom at one end of the studio and the garden terrace just outside.", "Na tlocrtu je kupaonica na jednom kraju studija, a vrtna terasa odmah ispred.", "Im Grundriss liegt das Bad an einem Ende des Studios, die Gartenterrasse direkt davor.", "Na tlorisu je kopalnica na enem koncu studia, vrtna terasa pa tik pred njim."],
+      "alt-zlarin-room": ["The orange wall marks the sleeping corner, with the double bed beside the window.", "Narančasti zid ističe kutak za spavanje s bračnim krevetom uz prozor.", "Die orange Wand betont die Schlafecke mit dem Doppelbett am Fenster.", "Oranžna stena poudari spalni kotiček z zakonsko posteljo ob oknu."],
+      "alt-zlarin-kitchen": ["The dining table stands near the door, opposite the compact kitchen counter.", "Blagovaonski stol stoji blizu vrata, nasuprot kompaktnoj kuhinjskoj plohi.", "Der Esstisch steht nahe der Tür, gegenüber der kompakten Küchenzeile.", "Jedilna miza stoji blizu vrat, nasproti kompaktnega kuhinjskega pulta."],
+      "alt-zlarin-veranda": ["Follow the garden path to the studio door and its covered seating area.", "Vrtna staza vodi do vrata studija i natkrivenog kutka za sjedenje.", "Der Gartenweg führt zur Studiotür und zum überdachten Sitzplatz.", "Vrtna pot vodi do vrat studia in pokritega kotička za sedenje."],
+      "alt-play": ["The slide peeks out between the trees. There’s a playhouse on the other side of the garden.", "Tobogan proviruje među stablima, a na drugoj strani vrta je kućica za igru.", "Die Rutsche blitzt zwischen den Bäumen hervor, auf der anderen Gartenseite steht das Spielhaus.", "Tobogan kuka izmed dreves, na drugi strani vrta pa stoji otroška hišica."]
+    };
+    const previous = document.getElementById("gallery-prev");
+    const next = document.getElementById("gallery-next");
+    const title = document.getElementById("gallery-title");
+    const count = document.getElementById("gallery-count");
+    const description = document.getElementById("gallery-description");
+    let opener;
+    let slides = [];
+    let current = 0;
 
-<footer>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4">
-                <span class="copyright">&copy; Apartmani Mihić 2010-2025</span>
-            </div>
-            <div class="col-md-4">
-                <ul class="list-inline social-buttons">
-                    <li><a href="#"><i class="fa fa-twitter"></i></a>
-                    </li>
-                    <li><a href="#"><i class="fa fa-facebook"></i></a>
-                    </li>
-                    <li><a href="#"><i class="fa fa-linkedin"></i></a>
-                    </li>
-                </ul>
-            </div>
-            <div class="col-md-4">
-                <ul class="list-inline quicklinks">
-                    <li><a href="mailto:info@apartmani-mihic.hr">info@apartmani-mihic.hr</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</footer>
+    function refreshCaption() {
+      const thumbnail = slides[current].querySelector("img");
+      caption.textContent = thumbnail.alt;
+      const locale = document.documentElement.lang;
+      const formatter = new Intl.NumberFormat(locale);
+      count.textContent = formatter.format(current + 1) + " / " + formatter.format(slides.length);
+      const apartment = opener.closest(".apartment");
+      title.textContent = apartment?.querySelector("h3").textContent
+        ?? document.querySelector("#garden h2").textContent;
+      const key = thumbnail.dataset.i18nAlt;
+      const copy = photoNotes[key] || [];
+      description.textContent = copy[["en", "hr", "de", "sl"].indexOf(locale)] || "";
+    }
 
+    function showSlide(index) {
+      current = (index + slides.length) % slides.length;
+      photo.src = slides[current].href;
+      refreshCaption();
+    }
 
-<!-- jQuery -->
-<script src="js/jquery.js"></script>
+    previous.addEventListener("click", () => showSlide(current - 1));
+    next.addEventListener("click", () => showSlide(current + 1));
+    dialog.addEventListener("keydown", event => {
+      if (slides.length < 2 || !["ArrowLeft", "ArrowRight"].includes(event.key)) return;
+      event.preventDefault();
+      showSlide(current + (event.key === "ArrowRight" ? 1 : -1));
+    });
+    let swipeStart;
+    photo.addEventListener("touchstart", event => {
+      swipeStart = event.touches.length === 1 ? event.touches[0].clientX : undefined;
+    }, {passive: true});
+    photo.addEventListener("touchend", event => {
+      if (swipeStart === undefined || slides.length < 2) return;
+      const distance = event.changedTouches[0].clientX - swipeStart;
+      swipeStart = undefined;
+      if (Math.abs(distance) > 45) showSlide(current + (distance < 0 ? 1 : -1));
+    }, {passive: true});
 
-<!-- Bootstrap Core JavaScript -->
-<script src="js/bootstrap.min.js"></script>
-
-<!-- Plugin JavaScript -->
-<script src="http://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
-<script src="js/classie.js"></script>
-<script src="js/cbpAnimatedHeader.js"></script>
-
-<!-- Contact Form JavaScript -->
-<script src="js/jqBootstrapValidation.js"></script>
-<script src="js/contact_form.js"></script>
-
-<!-- Custom Theme JavaScript -->
-<script src="js/agency.js"></script>
-<script type="text/javascript" src="lightbox2/js/lightbox.min.js"></script>
-</body>
-</html>
+    document.querySelectorAll("a[data-gallery]").forEach(link => {
+      link.addEventListener("click", event => {
+        if (typeof dialog.showModal !== "function" || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        opener = link;
+        const apartment = link.closest(".apartment");
+        slides = apartment ? [...apartment.querySelectorAll("a[data-gallery]")] : [link];
+        previous.parentElement.hidden = slides.length < 2;
+        showSlide(slides.indexOf(link));
+        dialog.showModal();
+      });
+    });
+    dialog.querySelector(".gallery-close").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+    dialog.addEventListener("close", () => {
+      opener?.focus({ preventScroll: true });
+      opener = undefined;
+      photo.removeAttribute("src");
+    });
+    document.addEventListener("site:language", () => {
+      resetOutput();
+      if (submitted) validate();
+      if (dialog.open) refreshCaption();
+    });
+  });
+</script>
+</body></html>
