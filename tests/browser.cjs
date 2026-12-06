@@ -49,6 +49,9 @@ async function main() {
     assert.equal(await gallery.evaluate(el => el === document.activeElement), true);
 
     for (const [id, total] of [["tijat", 9], ["prvic", 10], ["zlarin", 8]]) {
+      const details = page.locator(`#${id} details`);
+      assert.equal(await details.evaluate(el => el.open), false);
+      await details.locator("summary").click();
       const links = page.locator(`#${id} [data-gallery]`);
       await links.last().click();
       assert.equal(await page.locator("#gallery-count").textContent(), `${total} / ${total}`);
@@ -62,6 +65,8 @@ async function main() {
       await page.keyboard.press("Escape");
       assert.ok(await links.last().evaluate(link => link === document.activeElement));
     }
+    assert.equal(await page.locator("#prices tbody tr").count(), 7);
+    assert.match(await page.locator("#prices tbody tr").nth(3).textContent(), /85 €.*65 €/);
 
     const apartment = page.locator("#inq-apartment");
     for (const name of ["Tijat", "Prvić", "Zlarin"]) {
